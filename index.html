@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Untuk Manda</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,400;1,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow a"></div><div class="glow b"></div>
+<canvas id="fx"></canvas>
+<div class="top"><span>Manda &amp; Rangga</span><button class="btn" id="mt">♪ Musik: off</button></div>
+
+<main>
+<section class="page" id="home">
+  <div class="eyebrow" id="hello">Hai, Manda</div>
+  <h1>Untuk<br>Manda.</h1>
+  <p>maaf enggak seberapa hehe, made just for you. pelan pelan ajaaa please baca nya, biar ada kenangan.</p>
+  <a class="btn main" id="start" href="#gallery">Mulai Menjelajah →</a>
+</section>
+
+<section class="page" id="gallery">
+  <div><div class="eyebrow">Our Gallery</div><h2>Album Kita</h2><p class="sub">Tap foto buat baca cerita di baliknya. Di dalam, kamu bisa pasang foto aslinya.</p></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="page" id="music">
+  <div><div class="eyebrow">Our Playlist</div><h2>Jukebox Kita</h2></div>
+  <div class="vinyl" id="vinyl"></div>
+  <canvas id="viz" width="600" height="140"></canvas>
+  <div class="ctrl"><button class="btn main" id="pp">▶ Play</button><label class="btn">+ Tambah lagu<input type="file" accept="audio/*" id="addsong" hidden multiple></label></div>
+  <div id="tl"></div>
+</section>
+
+<section class="page" id="letter">
+  <div><div class="eyebrow">Notes &amp; Letters</div><h2>Isi Hati</h2><p class="sub">Tap amplopnya, pelan-pelan aja bacanya.</p></div>
+  <div class="env" id="env"><div class="bk"></div><div class="fl"></div><div class="seal">♥</div><div class="ft"></div></div>
+  <div class="paper" id="paper"></div>
+  <div class="notes" id="notes"></div>
+</section>
+
+<section class="page" id="secret">
+  <div><div class="eyebrow">Secret Page</div><h2>Kejutan Terakhir</h2><p class="sub">CUMAAAAA 5 SOALLL TAPIII JAWAB YG JUJUR</p></div>
+  <div class="card" id="quiz"></div>
+</section>
+</main>
+
+<div class="lb" id="lb"><div class="lbc"><div class="lbi" id="lbi"></div><div class="lbt"><h3 id="lbh"></h3><p id="lbp"></p><label class="btn">Pasang / ganti foto<input type="file" accept="image/*" id="lbf" hidden></label> <button class="btn" id="lbx">Tutup</button></div></div></div>
+
+<nav class="tabs" id="tabs">
+  <a href="#home">Home</a><a href="#gallery">Galeri</a><a href="#music">Musik</a><a href="#letter">Surat</a><a href="#secret">Rahasia</a>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
